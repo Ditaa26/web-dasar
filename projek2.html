@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dita</title>
+  <link rel="shortcut icon" type="image/png" href="logo.png" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #eef6fb;
+      color: #2c3e50;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #0077b6;
+      color: white;
+      padding: 15px 30px 10px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      font-size: 14px;
+    }
+
+    .container {
+      display: flex;
+      flex: 1;
+    }
+
+    .sidebar {
+      width: 260px;
+      background-color: #ffffff;
+      padding: 30px 20px;
+      box-shadow: 2px 0 10px rgba(0, 0, 0, 0.06);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .sidebar img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      border: 3px solid #bcd6f1;
+    }
+
+    .sidebar hr {
+      width: 80%;
+      border: none;
+      border-top: 1px solid #ccc;
+      margin: 20px 0;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+      width: 100%;
+    }
+
+    .sidebar li {
+      margin: 12px 0;
+    }
+
+    .sidebar a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #0077b6;
+      padding: 10px 15px;
+      display: block;
+      border-radius: 8px;
+      transition: background-color 0.3s;
+    }
+
+    .sidebar a:hover {
+      background-color: #d0e8f7;
+    }
+
+    .content {
+      flex: 1;
+      padding: 40px;
+      box-sizing: border-box;
+    }
+
+    .content h2:first-of-type {
+      margin-top: 10px;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin-top: 30px;
+      color: #023e8a;
+    }
+
+    h3 {
+      font-size: 18px;
+      margin-top: 20px;
+      color: #0353a4;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    ul li {
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    strong {
+      color: #0077b6;
+    }
+
+    i {
+      color: #5a5a5a;
+    }
+
+    footer {
+      background-color: #f5f5f5;
+      padding: 15px 30px;
+      text-align: center;
+      font-size: 13px;
+      color: #666;
+      border-top: 1px solid #ddd;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        width: 100%;
+        box-shadow: none;
+        border-bottom: 1px solid #ccc;
+      }
+
+      .content {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dita Tiara Putri</h1>
+    <p>Mahasiswi Informatika | Web Enthusiast & UI/UX Lover</p>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <img src="dita.jpeg" alt="Foto Dita" />
+      <hr />
+      <ul>
+        <li><a href="projek5.html">📌 Profil</a></li>
+        <li><a href="projek4.html">📅 Kegiatan</a></li>
+        <li><a href="mailto:ditatiara@gmail.com">✉️ Email Saya</a></li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <h2>Selamat Datang di Websiteku</h2>
+      <p>
+        Terima kasih telah mengunjungi halaman ini. Website ini berisi tentang siapa saya, apa yang saya lakukan, dan minat saya dalam bidang <strong>teknologi & informatika</strong>.
+      </p>
+
+      <h2>Tentang Saya</h2>
+      <p>
+        Halo! Saya <strong>Dita Tiara Putri</strong>, seorang mahasiswa yang memiliki ketertarikan besar terhadap dunia teknologi, terutama <strong>pengembangan web</strong> dan <strong>UI/UX design</strong>. 
+        Saya senang mencoba hal-hal baru, belajar pemrograman, serta mengembangkan sesuatu yang kreatif dan fungsional. Di waktu luang, saya juga menulis dan membuat desain estetis.
+      </p>
+
+      <h2>Ilmu Pengetahuan</h2>
+      <p>
+        <i>Informatika</i> adalah ilmu yang mempelajari bagaimana data diproses, disimpan, dikirimkan, dan digunakan melalui sistem komputer. Bidang ini sangat luas dan dinamis.
+      </p>
+
+      <h3>Cabang Ilmu Informatika</h3>
+      <ul>
+        <li><b>Pemrograman:</b> Menulis kode menggunakan bahasa seperti <code>Python</code>, <code>Java</code>, atau <code>C++</code> untuk menciptakan aplikasi.</li>
+        <li><b>Jaringan Komputer:</b> Mempelajari bagaimana perangkat saling terhubung dan berkomunikasi dalam suatu sistem.</li>
+        <li><b>Kecerdasan Buatan:</b> Mengembangkan sistem yang bisa berpikir dan belajar secara mandiri seperti manusia.</li>
+        <li><b>Rekayasa Perangkat Lunak:</b> Merancang dan membangun software secara terstruktur, efisien, dan mudah dipelihara.</li>
+      </ul>
+    </main>
+  </div>
+
+  <footer>
+    &copy; 2025 Dita Tiara Putri — Dibuat dengan ❤️ untuk belajar dan berbagi.
+  </footer>
+</body>
+</html>
